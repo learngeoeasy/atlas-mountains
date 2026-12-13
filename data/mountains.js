@@ -1,5 +1,3 @@
-// Дані атласу-тренажера «Гори та рівнини». Згенеровано з v5 з виправленнями (див. CHANGELOG.md).
-// Координати: [довгота, широта]. heightM — абсолютна висота, м.
 const MOUNTAINS_DATA = {
   "type": "FeatureCollection",
   "features": [
